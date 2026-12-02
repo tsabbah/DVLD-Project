@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD", "DVLD\DVLD.csproj", "{5FF24459-F8CE-4019-AAF4-C17A03E74FD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BussinesLayer", "BusinessLayer\BussinesLayer.csproj", "{03AED317-876D-4D3B-A55B-DCD56C4BF118}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataLayer", "DataLayer\DataLayer.csproj", "{B46B843F-AFE9-44B2-9CD1-C9FBA3838236}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FF24459-F8CE-4019-AAF4-C17A03E74FD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FF24459-F8CE-4019-AAF4-C17A03E74FD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FF24459-F8CE-4019-AAF4-C17A03E74FD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FF24459-F8CE-4019-AAF4-C17A03E74FD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03AED317-876D-4D3B-A55B-DCD56C4BF118}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03AED317-876D-4D3B-A55B-DCD56C4BF118}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03AED317-876D-4D3B-A55B-DCD56C4BF118}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03AED317-876D-4D3B-A55B-DCD56C4BF118}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B46B843F-AFE9-44B2-9CD1-C9FBA3838236}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B46B843F-AFE9-44B2-9CD1-C9FBA3838236}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B46B843F-AFE9-44B2-9CD1-C9FBA3838236}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B46B843F-AFE9-44B2-9CD1-C9FBA3838236}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B408A4C4-9E2B-4755-9D9A-EAEE4890DE54}
+	EndGlobalSection
+EndGlobal
